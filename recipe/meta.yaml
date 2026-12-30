@@ -1,5 +1,5 @@
 {% set name = "pyro-ppl" %}
-{% set version = "1.9.2" %}
+{% set version = "1.9.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: e4a4b089023777c0bc98c01db4c6ed5e39a1001985ebccfe210dc545bf5b24dd
+  sha256: 716decb35fb402ea18bfce02e3ef8986adc970d5ab5e0db1fe1d5ffa61d1fbbf
 
 build:
   noarch: python
